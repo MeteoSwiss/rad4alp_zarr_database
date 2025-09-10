@@ -1,0 +1,15 @@
+PRODUCTS: 
+  HDF5: ["BZCH", "CPCH_0005", "CPCH_0060", "MZCH", "CZC", "HZT", "EZC_015", "EZC_020", "EZC_045", "EZC_050", "RZC"]
+  METRANET: ["NZC"]
+CHUNK_SIZES: {"time": 48, "z": 1, "y": 640, "x": 710}
+TIME_REF: 
+  TSTART: "0000"
+  TEND: "2355"
+  TSTEP: 5
+# Base path for data
+BASE_PATH:
+  HDF5: "/store_new/mch/msrad/radar/swiss/data/hdf5/"
+  METRANET: "/store_new/mch/msrad/radar/swiss/data/"
+# Path for zarr database
+ZARR_PATH: "/store_new/mch/msrad/radar/cart_products_zarr_db_tests.zarr"
+N_WORKERS: 4 # for multithreading
